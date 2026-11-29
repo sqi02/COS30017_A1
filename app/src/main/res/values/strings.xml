@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">assignment01</string>
+    <string name="app_name">COS30017A1</string>
     <string name="title">Gymnastics App</string>
     <string name="perform">Perform</string>
     <string name="deduct">Deduction</string>
@@ -9,4 +9,5 @@
     <string name="total">Performance Total</string>
     <string name="light_mode">Light Mode</string>
     <string name="dark_mode">Dark Mode</string>
+    <string name="begin">Begin</string>
 </resources>

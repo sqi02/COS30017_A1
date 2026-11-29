@@ -10,11 +10,13 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Assignment1">
+        android:theme="@style/Theme.COS30017A1">
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.Assignment1">
+            android:label="@string/app_name"
+            android:theme="@style/Theme.COS30017A1"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
